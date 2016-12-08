@@ -3,6 +3,7 @@
 
 # Overview
 
+![Visiting a Digital Clinic](https://cloud.githubusercontent.com/assets/8347838/21001266/60e23150-bd45-11e6-9780-adba394665de.jpg)
 
 
 # Step 1.
