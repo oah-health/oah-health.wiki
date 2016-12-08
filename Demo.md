@@ -13,7 +13,7 @@ Connect to the Digital Clinic Wifi, if not already connected
 
 Scan the Digital Clinic QR code
 
-
+[qrcode](https://cloud.githubusercontent.com/assets/8347838/20999671/6c72d51e-bd3c-11e6-9baf-ad2d7aaf5cc1.png)
 
 # Step 2 
 
