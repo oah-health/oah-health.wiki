@@ -40,6 +40,7 @@ Upload your details while you wait.
 
 Consultation with the Dr. 
 
+checkout... [Doctor Attending A Patient](Doctor_Attending_A_Patient)
 
 # Step 6.
 
