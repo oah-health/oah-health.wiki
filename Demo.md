@@ -17,6 +17,8 @@ Scan the Digital Clinic QR code
 ![Digital Clinic QR Code](https://cloud.githubusercontent.com/assets/8347838/20999671/6c72d51e-bd3c-11e6-9baf-ad2d7aaf5cc1.png)
 
 
+This will take you to the reception area of the [digital clinic] (http://digitalclinicnjb5rwgzp3.devcloud.acquia-sites.com/)
+
 # Step 2 
 
 Enter the mobile number 
