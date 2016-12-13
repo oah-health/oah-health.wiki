@@ -1,1 +1,1 @@
-![digitalclinicarchitecture](https://cloud.githubusercontent.com/assets/8347838/21132409/d83e4a34-c139-11e6-8c1a-13e41d515b2e.png)
+![digitalclinicarch0.0.1](https://cloud.githubusercontent.com/assets/8347838/21141767/f194280c-c164-11e6-85df-821e717cabbf.png)
