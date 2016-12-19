@@ -30,7 +30,7 @@ Scan Aadhaar card
 
 # Step 3 
 
-Show Wait Time and Book an appointment
+Check the Wait Time and Book an appointment
 
 
 # Step 4.
