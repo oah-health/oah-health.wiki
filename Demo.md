@@ -10,12 +10,14 @@
 
 Connect to the Digital Clinic Wifi, if not already connected
 
-Download the Digital Clinic Visitor App or 
+Download the Digital Clinic Visitor App  
 
 ![Digital Clinic Visitor App](https://cloud.githubusercontent.com/assets/8347838/21362176/4187e49a-c70d-11e6-97b1-d377916a6c70.png)
 
 
-Scan the Digital Clinic QR code
+![Launch the Digital Clinic App](https://cloud.githubusercontent.com/assets/8347838/21362269/951c4ae2-c70d-11e6-888b-b7505ac24d36.png)
+
+You can Scan the Digital Clinic QR code
 
 ![Digital Clinic QR Code](https://cloud.githubusercontent.com/assets/8347838/20999671/6c72d51e-bd3c-11e6-9baf-ad2d7aaf5cc1.png)
 
