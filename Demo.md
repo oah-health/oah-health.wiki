@@ -28,7 +28,7 @@ You can Scan the Digital Clinic QR code
 
 This will take you to the reception area of the [digital clinic] (http://digitalclinicnjb5rwgzp3.devcloud.acquia-sites.com/)
 
-![03-about](https://cloud.githubusercontent.com/assets/117592/21378123/e44165ec-c769-11e6-88c5-8b0ce68ec155.png)
+
 
 # Step 2 
 
@@ -40,8 +40,13 @@ Scan Aadhaar card
 
 
 # Step 3 
-![02-wait](https://cloud.githubusercontent.com/assets/117592/21378122/e3f5cf88-c769-11e6-992e-0bf690071b58.png)
+
 Check the Wait Time and Book an appointment
+
+
+Wait Time      |  Contact Details 
+:-------------------------:|:-------------------------:
+![02-wait](https://cloud.githubusercontent.com/assets/117592/21378122/e3f5cf88-c769-11e6-992e-0bf690071b58.png)  | ![03-about](https://cloud.githubusercontent.com/assets/117592/21378123/e44165ec-c769-11e6-88c5-8b0ce68ec155.png)
 
 
 # Step 4.
