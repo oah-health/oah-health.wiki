@@ -33,7 +33,11 @@ This will take you to the reception area of the [digital clinic] (http://digital
 # Step 2 
 
 Enter the mobile number 
-![01-register](https://cloud.githubusercontent.com/assets/117592/21378124/e445ce02-c769-11e6-9ca5-815f224ff158.png)
+
+
+Register      |  
+:-------------------------:|
+![01-register](https://cloud.githubusercontent.com/assets/117592/21378124/e445ce02-c769-11e6-9ca5-815f224ff158.png)  
 Or
 
 Scan Aadhaar card
