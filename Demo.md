@@ -12,10 +12,14 @@ Connect to the Digital Clinic Wifi, if not already connected
 
 Download the Digital Clinic Visitor App  
 
-![Digital Clinic Visitor App](https://cloud.githubusercontent.com/assets/8347838/21362176/4187e49a-c70d-11e6-97b1-d377916a6c70.png)
+Downloaded App         |  Digital Clinic 
+:-------------------------:|:-------------------------:
+![Digital Clinic Visitor App](https://cloud.githubusercontent.com/assets/8347838/21362176/4187e49a-c70d-11e6-97b1-d377916a6c70.png)  | ![Launch the Digital Clinic App](https://cloud.githubusercontent.com/assets/8347838/21362269/951c4ae2-c70d-11e6-888b-b7505ac24d36.png)
 
 
-![Launch the Digital Clinic App](https://cloud.githubusercontent.com/assets/8347838/21362269/951c4ae2-c70d-11e6-888b-b7505ac24d36.png)
+
+
+
 
 You can Scan the Digital Clinic QR code
 
@@ -23,11 +27,13 @@ You can Scan the Digital Clinic QR code
 
 
 This will take you to the reception area of the [digital clinic] (http://digitalclinicnjb5rwgzp3.devcloud.acquia-sites.com/)
-![03-about](https://cloud.githubusercontent.com/assets/117592/21378123/e44165ec-c769-11e6-88c5-8b0ce68ec155.png)
-# Step 2 
-![01-register](https://cloud.githubusercontent.com/assets/117592/21378124/e445ce02-c769-11e6-9ca5-815f224ff158.png)
-Enter the mobile number 
 
+![03-about](https://cloud.githubusercontent.com/assets/117592/21378123/e44165ec-c769-11e6-88c5-8b0ce68ec155.png)
+
+# Step 2 
+
+Enter the mobile number 
+![01-register](https://cloud.githubusercontent.com/assets/117592/21378124/e445ce02-c769-11e6-9ca5-815f224ff158.png)
 Or
 
 Scan Aadhaar card
