@@ -35,7 +35,7 @@ This will take you to the reception area of the [digital clinic] (http://digital
 Enter the mobile number 
 
 
-Register      |  
+        Register           |  
 :-------------------------:|
 ![01-register](https://cloud.githubusercontent.com/assets/117592/21378124/e445ce02-c769-11e6-9ca5-815f224ff158.png)  |
   
